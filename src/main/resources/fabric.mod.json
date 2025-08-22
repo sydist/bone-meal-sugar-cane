@@ -2,27 +2,21 @@
   "schemaVersion": 1,
   "id": "bone_meal_sugar_cane",
   "version": "${version}",
-  "name": "bone-meal-sugar-cane",
-  "description": "This is an example description! Tell everyone what your mod is about!",
-  "authors": ["Me!"],
-  "contact": {
-    "homepage": "https://fabricmc.net/",
-    "sources": "https://github.com/FabricMC/fabric-example-mod"
-  },
-  "license": "CC0-1.0",
-  "icon": "assets/bone_meal_sugar_cane/icon.png",
+  "name": "Bone Meal Sugar Cane",
+  "description": "You can now use bone meal on sugar cane to grow it instantly.",
+  "authors": ["sydist"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/bone_meal_sugar_cane/icon.jpg",
   "environment": "*",
   "entrypoints": {
     "main": ["bone_meal_sugar_cane.BoneMealSugarCane"]
   },
-  "mixins": ["bone_meal_sugar_cane.mixins.json"],
+  "mixins": [],
   "depends": {
-    "fabricloader": ">=0.16.14",
-    "minecraft": "~1.21.7",
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21",
     "java": ">=21",
     "fabric-api": "*"
-  },
-  "suggests": {
-    "another-mod": "*"
   }
 }
