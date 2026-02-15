@@ -43,7 +43,7 @@ public class BoneMealSugarCane implements ModInitializer {
 					world.setBlockState(blockPos.up(i), Blocks.SUGAR_CANE.getDefaultState());
 				}
 
-				if (!world.isClient) {
+				if (!world.isClient()) {
 					world.syncWorldEvent(WorldEvents.BONE_MEAL_USED, hitResult.getBlockPos(), 15);
 				} else {
 					ParticleUtil.spawnParticlesAround(world, hitResult.getBlockPos(), 15, ParticleTypes.HAPPY_VILLAGER);
